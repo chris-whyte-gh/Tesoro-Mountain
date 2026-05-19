@@ -116,6 +116,25 @@ body {
     line-height: 1.8;
 }
 
+/* Map Section */
+.map-container {
+    margin-top: 1.5rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.map-container iframe {
+    display: block;
+}
+
+.map-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
+
 /* Goals Section */
 .goals-list {
     display: flex;
